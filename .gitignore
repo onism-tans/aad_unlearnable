@@ -1,0 +1,36 @@
+# Python / IDE
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.idea/
+.vscode/
+
+# Cache & generated datasets
+cache/
+datasets/
+
+# Local server / deployment runbooks
+DEPLOY.md
+RUN_COMMANDS.md
+
+# Experiment outputs (keep only curated sample checkpoints)
+results/*
+!results/checkpoints/
+
+# Large data / checkpoint artifacts
+*.npz
+*.npy
+*.mat
+*.pt
+*.pth
+*.ckpt
+*.log
+
+# Whitelist electrode coordinates and curated sample checkpoints
+!vendor/locs_orig.mat
+!results/checkpoints/
+!results/checkpoints/*.pt
+
+# OS files
+.DS_Store
+Thumbs.db
